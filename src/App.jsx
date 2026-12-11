@@ -149,7 +149,7 @@ export default function App() {
 
             <span className="text-sm text-gray-600">
               I agree to the rules and understand that my submission
-              will published anonymously on the Instagram page @usq_love_letters
+              will be published anonymously on the Instagram page @usq_love_letters
             </span>
           </label>
 
