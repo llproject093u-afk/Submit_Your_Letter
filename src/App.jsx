@@ -72,7 +72,7 @@ export default function App() {
 
             <p className="text-sm text-gray-600 leading-relaxed">
               If approved, your letter will get published anonymously
-              on the Instagram page @usql_oveletters.
+              on the Instagram page @usq_love_letters
             </p>
           </div>
           <button
