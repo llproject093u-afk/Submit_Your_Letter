@@ -115,7 +115,7 @@ export default function App() {
           <p className="text-sm text-purple-900">
             <strong>📢 Where will your letter go?</strong>
             <br />
-            Your letters will be posted anonymously on the Instagram page @usql_oveletters.
+            Your letters will be posted anonymously on the Instagram page @usq_love_letters
           </p>
         </div>
 
@@ -149,7 +149,7 @@ export default function App() {
 
             <span className="text-sm text-gray-600">
               I agree to the rules and understand that my submission
-              will published anonymously on the Instagram page.
+              will published anonymously on the Instagram page @usq_love_letters
             </span>
           </label>
 
