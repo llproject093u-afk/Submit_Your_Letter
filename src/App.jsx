@@ -102,7 +102,7 @@ export default function App() {
 
         <div className="bg-pink-50 border border-pink-100 rounded-xl p-4 mb-6">
           <h2 className="font-semibold text-pink-800 mb-2">
-            Just keep these points in mind while writing your letter!
+            Just keep these rules in mind while writing your letter!
           </h2>
 
           <ul className="text-sm text-gray-700 space-y-2 list-disc pl-5">
